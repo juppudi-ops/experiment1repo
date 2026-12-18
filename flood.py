@@ -56,5 +56,6 @@ result = model.predict(new_data)
 
 if result[0] == 1:
     print("\nFlood Risk Detected!")
+    print("\n Preventive measures to be taken")
 else:
     print("\nNo Flood Risk Detected!")
